@@ -35,8 +35,6 @@
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
 | **[moto-g54-command-deck](https://github.com/Drexxz/moto-g54-command-deck)** | Monitor de PC en tiempo real y *Stream Deck* por Wi-Fi para Moto G54 con tema dinámico del fondo de escritorio. | Python, FastAPI, WebSockets, HTML/CSS/JS |
-| **[IO2](https://github.com/Drexxz/IO2)** | Prácticas y notebooks de Investigación de Operaciones II. | Jupyter Notebook |
-| **[PracticaSO](https://github.com/Drexxz/PracticaSO)** | Práctica web de Sistemas Operativos. | HTML |
 
 ---
 
